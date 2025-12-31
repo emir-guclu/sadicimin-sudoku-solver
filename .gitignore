@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.venv/
+.env/
+Report.docx
+.env
+.env.*
+preprocessed_images/
+.vscode/
+.idea/
+.DS_Store
+*.log
